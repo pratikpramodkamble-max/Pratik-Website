@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratik Kamble — AI in Construction</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">PK<span class="accent">.</span></a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Global Background Canvas -->
+    <canvas id="gridCanvas" class="global-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">
+                <span class="tag-dot"></span>
+                <span>QA/QC Engineer · Dublin, Ireland</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line reveal-up" style="--delay: 0.1s">Pratik</span>
+                <span class="line reveal-up" style="--delay: 0.2s">Kamble<span class="accent">.</span></span>
+            </h1>
+            <p class="hero-subtitle reveal-up" style="--delay: 0.35s">
+                Building the future where <span class="gradient-text">Artificial Intelligence</span> 
+                meets <span class="gradient-text-alt">Construction Engineering</span>
+            </p>
+            <div class="hero-cta reveal-up" style="--delay: 0.5s">
+                <a href="/Pratik_Kamble_CV.pdf" download class="btn btn-primary">
+                    <span>Download My CV</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+            <div class="hero-stats reveal-up" style="--delay: 0.65s">
+                <div class="stat">
+                    <span class="stat-number" data-count="10">0</span><span class="accent">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="500">0</span><span class="accent">+</span>
+                    <span class="stat-label">Connections</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="15">0</span><span class="accent">+</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><span class="tag-number">01</span> About</span>
+                <h2 class="section-title reveal-up">Where Engineering<br><span class="gradient-text">Meets Intelligence</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-up">
+                    <p class="about-lead">I'm a QA/QC Engineer with a unique blend of electrical engineering expertise and data science knowledge, pioneering the intersection of AI and construction.</p>
+                    <p>With over a decade of experience spanning power stations, data centres, and complex infrastructure projects, I bring a deep understanding of construction quality processes. My Master's in Business Analytics from the University of Limerick, combined with certifications in Data Science, positions me at the cutting edge of the industry's digital transformation.</p>
+                    <p>I believe the construction industry is on the brink of an AI revolution — from predictive quality control to intelligent project management. I'm here to lead that change.</p>
+                </div>
+                <div class="about-visual reveal-up">
+                    <div class="ai-construct-card">
+                        <div class="card-grid-bg"></div>
+                        <div class="card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>AI × Construction</h3>
+                        <p>Bridging data-driven intelligence with hands-on engineering excellence</p>
+                        <div class="card-tags">
+                            <span>Machine Learning</span>
+                            <span>Quality Control</span>
+                            <span>Data Analytics</span>
+                            <span>BIM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><span class="tag-number">02</span> Experience</span>
+                <h2 class="section-title reveal-up">A Decade of<br><span class="gradient-text-alt">Building Excellence</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal-left" data-year="2024">
+                    <div class="timeline-marker">
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">Nov 2024 — Present</div>
+                        <h3>QA/QC Engineer</h3>
+                        <h4>CJK · Dublin, Ireland</h4>
+                        <p>Managing quality assurance for the Garage Castle 110 KV Power Station. Developed cable schedule tracking systems and quality control frameworks that accelerated inspection workflows.</p>
+                        <div class="timeline-tags">
+                            <span>Power Station</span>
+                            <span>Data Centre</span>
+                            <span>Quality Systems</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right" data-year="2024">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">May 2024 — Nov 2024</div>
+                        <h3>Electrical Engineer (Package Manager)</h3>
+                        <h4>Winthrop Technologies · Dublin, Ireland</h4>
+                        <p>Ensured consistency in engineering delivery quality across projects. Coordinated with BIM and Quality Managers, managed engineering procedures, and executed project audits for compliance.</p>
+                        <div class="timeline-tags">
+                            <span>BIM</span>
+                            <span>Project Audits</span>
+                            <span>Engineering Delivery</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left" data-year="2020">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">Jan 2020 — Oct 2021</div>
+                        <h3>Electrical Engineer</h3>
+                        <h4>Bit Hub Technology · Pune, India</h4>
+                        <p>Achieved 95%+ accuracy in technical drawing reviews. Provided technical guidance with 90% satisfaction rate. Maintained 100% RFI response rate within deadlines.</p>
+                        <div class="timeline-tags">
+                            <span>Technical Reviews</span>
+                            <span>RFI Management</span>
+                            <span>Compliance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-right" data-year="2017">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">Sep 2017 — Oct 2019</div>
+                        <h3>Electrical Engineer</h3>
+                        <h4>Vishal Expert Services · Vasai, India</h4>
+                        <p>Managed electrical instrument designs from HT to LT circuits. Supervised projects ensuring quality checks, safety standards, and timely completion. Contractor and Consultant role.</p>
+                        <div class="timeline-tags">
+                            <span>HT/LT Circuits</span>
+                            <span>Safety Standards</span>
+                            <span>Consulting</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-left" data-year="2014">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">Sep 2014 — Nov 2015</div>
+                        <h3>Junior Electrical Engineer</h3>
+                        <h4>Mind Spark Technology · Navi Mumbai, India</h4>
+                        <p>Reduced procurement disputes by 25% and project delays by 30%. Maintained zero major safety incidents. Managed sub-contractors for system design and testing.</p>
+                        <div class="timeline-tags">
+                            <span>AutoCAD</span>
+                            <span>Cost Analysis</span>
+                            <span>Safety</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><span class="tag-number">03</span> Skills</span>
+                <h2 class="section-title reveal-up">The Toolkit for<br><span class="gradient-text">Tomorrow's Construction</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal-up" style="--delay: 0s">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M2 20h20M5 20V10l7-7 7 7v10M9 20v-4h6v4"/>
+                        </svg>
+                    </div>
+                    <h3>Construction & Engineering</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar" data-skill="Quality Control & Assurance" data-level="95"></div>
+                        <div class="skill-bar" data-skill="Electrical Engineering" data-level="92"></div>
+                        <div class="skill-bar" data-skill="Project Management" data-level="88"></div>
+                        <div class="skill-bar" data-skill="Data Centre Construction" data-level="85"></div>
+                        <div class="skill-bar" data-skill="Power Systems" data-level="90"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up" style="--delay: 0.1s">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+                        </svg>
+                    </div>
+                    <h3>AI & Data Science</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar" data-skill="Python & Machine Learning" data-level="80"></div>
+                        <div class="skill-bar" data-skill="SQL & Database Systems" data-level="85"></div>
+                        <div class="skill-bar" data-skill="Data Visualization" data-level="88"></div>
+                        <div class="skill-bar" data-skill="Business Analytics" data-level="85"></div>
+                        <div class="skill-bar" data-skill="Statistical Analysis" data-level="78"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up" style="--delay: 0.2s">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Tools & Technologies</h3>
+                    <div class="tech-grid">
+                        <span class="tech-tag">Revit MEP</span>
+                        <span class="tech-tag">AutoCAD</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">Power BI</span>
+                        <span class="tech-tag">Tableau</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">R</span>
+                        <span class="tech-tag">Excel</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Hive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><span class="tag-number">04</span> Education</span>
+                <h2 class="section-title reveal-up">Academic<br><span class="gradient-text-alt">Foundation</span></h2>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card reveal-up" style="--delay: 0s">
+                    <div class="edu-year">2022 — 2023</div>
+                    <div class="edu-degree">M.Sc. Business Analytics</div>
+                    <div class="edu-school">University of Limerick</div>
+                    <div class="edu-grade">Grade: 2.1</div>
+                    <p>Data Analytics, Machine Learning, Big Data & Visualization, Applied Econometrics, Data Governance & Ethics</p>
+                </div>
+                <div class="edu-card reveal-up" style="--delay: 0.1s">
+                    <div class="edu-year">2020 — 2021</div>
+                    <div class="edu-degree">PG Diploma, Data Science</div>
+                    <div class="edu-school">IIIT Bangalore</div>
+                    <div class="edu-grade">Grade: 3/4</div>
+                    <p>Machine Learning, SQL & NoSQL, Big Data & Cloud, AWS, Hypothesis Testing, Data Analysis</p>
+                </div>
+                <div class="edu-card reveal-up" style="--delay: 0.2s">
+                    <div class="edu-year">2011 — 2014</div>
+                    <div class="edu-degree">B.E. Electrical & Electronics</div>
+                    <div class="edu-school">University of Mumbai</div>
+                    <div class="edu-grade">First Class</div>
+                    <p>Electrical Machines, Circuit Design, Energy Simulation, BIM, Engineering Drawing</p>
+                </div>
+                <div class="edu-card reveal-up" style="--delay: 0.3s">
+                    <div class="edu-year">2007 — 2011</div>
+                    <div class="edu-degree">Diploma, Electrical Engineering</div>
+                    <div class="edu-school">VJTI Mumbai</div>
+                    <div class="edu-grade">First Class</div>
+                    <p>Foundation in electrical engineering principles and practical applications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Marquee -->
+    <section class="section certs-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><span class="tag-number">05</span> Certifications</span>
+            </div>
+        </div>
+        <div class="marquee">
+            <div class="marquee-track">
+                <span class="marquee-item">Revit MEP & AutoCAD — CADD Centre</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Centre Power Load — Schneider Electric</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Centre Infrastructure — Schneider Electric</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Electrical Schematics — LinkedIn Learning</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Licensed Electrician — Government of Maharashtra</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Visualization with ggplot2 — DataCamp</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Regression in R — DataCamp</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Revit MEP & AutoCAD — CADD Centre</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Centre Power Load — Schneider Electric</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Centre Infrastructure — Schneider Electric</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Electrical Schematics — LinkedIn Learning</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Licensed Electrician — Government of Maharashtra</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Data Visualization with ggplot2 — DataCamp</span>
+                <span class="marquee-divider">◆</span>
+                <span class="marquee-item">Regression in R — DataCamp</span>
+                <span class="marquee-divider">◆</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="section-header">
+                    <span class="section-tag reveal-up"><span class="tag-number">06</span> Contact</span>
+                    <h2 class="section-title reveal-up">Let's Build<br><span class="gradient-text">Something Together</span></h2>
+                </div>
+                <p class="contact-text reveal-up">
+                    I'm always open to discussing AI in construction, new opportunities, 
+                    or how data-driven approaches can transform the built environment.
+                </p>
+                <div class="contact-cv reveal-up" style="margin-bottom: 32px;">
+                    <a href="/Pratik_Kamble_CV.pdf" download class="btn btn-primary">
+                        <span>Download My CV</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    </a>
+                </div>
+                <div class="contact-links reveal-up">
+                    <a href="https://www.linkedin.com/in/kamble-pratik/" target="_blank" rel="noopener" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:kamblepratik1909@gmail.com" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                        <span>Email</span>
+                    </a>
+                    <a href="#" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Dublin, Ireland</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-logo">PK<span class="accent">.</span></span>
+                <span class="footer-text">© 2026 Pratik Kamble. Engineered with precision.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
